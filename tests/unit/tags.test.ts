@@ -50,10 +50,11 @@ describe('TagTools', () => {
   });
 
   describe('getTools', () => {
-    it('should return 4 tag tools', () => {
+    it('should return 5 tag tools', () => {
       const tools = tagTools.getTools();
-      expect(tools).toHaveLength(4);
+      expect(tools).toHaveLength(5);
       const names = tools.map(t => t.name);
+      expect(names).toContain('bookstack_tags_taxonomy');
       expect(names).toContain('bookstack_tags_search');
       expect(names).toContain('bookstack_tags_list_all');
       expect(names).toContain('bookstack_tags_audit');
